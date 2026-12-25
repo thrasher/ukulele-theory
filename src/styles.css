@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 16px;
+}
+
+.chord {
+  max-width: 110px;
+  text-align: center;
+}
+
+.chordname {
+  border-radius: 5px;
+  min-width: 110px;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  color: #FFFFFF;
+  background-color: #000000;
+}
+
+.section {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+}
+
+.footer-links {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}

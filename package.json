@@ -1,0 +1,18 @@
+{
+  "name": "ukulele-theory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ukulele chord chart and fretboard playground powered by music theory calculations",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "npm test && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vitest": "^3.0.0"
+  }
+}
